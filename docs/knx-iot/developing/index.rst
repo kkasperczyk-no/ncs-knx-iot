@@ -20,10 +20,12 @@ For everything else, such as running the stack, commissioning, and datapoint per
 The board user interface comes from the shared board support under the :file:`subsys/ui/` directory.
 
 For the Kconfig options shared by all samples, see :ref:`knx_iot_config`.
+For tools used to test samples and develop applications, see :ref:`knx_iot_tools`.
 
 .. toctree::
    :maxdepth: 1
    :caption: Subpages
 
+   tools
    commissioning
    integration_library
