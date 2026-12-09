@@ -54,8 +54,8 @@ For more information, see :ref:`knx_iot_datapoint_persistence` and :ref:`knx_iot
 Commissioning
 =============
 
-The default configuration uses the OpenThread Joiner and ETS commissioning.
-To join the Thread network and commission the device with ETS, follow the :ref:`knx_iot_quickstart`.
+The default configuration uses the OpenThread Joiner and KNX commissioning.
+To join the Thread network and commission the device with ETS or the KNX IoT Point API Configuration Client, follow the :ref:`knx_iot_quickstart`.
 
 For a local test without ETS or a Thread Commissioner, build both samples with the hardcoded KNX and Thread profiles:
 
