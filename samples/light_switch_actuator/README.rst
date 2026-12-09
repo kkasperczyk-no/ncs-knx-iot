@@ -91,7 +91,7 @@ Button 1:
    Short press toggles KNX programming mode.
    Use it after the device has attached to a Thread network (**LED 0** steadily lit).
    Hold for six seconds to perform a KNX factory reset.
-   Available only with ETS commissioning (:option:`CONFIG_KNX_ETS_COMMISSIONING`).
+   Available only with the :option:`CONFIG_KNX_MAC_COMMISSIONING` Kconfig option enabled.
 
 Configuration
 *************

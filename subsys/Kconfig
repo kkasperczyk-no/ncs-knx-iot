@@ -36,14 +36,15 @@ if KNX_IOT_ADD_ON
 
 choice KNX_COMMISSIONING
 	prompt "KNX commissioning method"
-	default KNX_ETS_COMMISSIONING
+	default KNX_MAC_COMMISSIONING
 	help
 	  Select how KNX configuration is applied.
 
-config KNX_ETS_COMMISSIONING
-	bool "ETS commissioning"
+config KNX_MAC_COMMISSIONING
+	bool "MaC commissioning"
 	help
-	  Configure the device from ETS over Thread.
+	  Configure the device over Thread from a Management Client (MaC),
+	  such as ETS or the KNX IoT Point API Configuration Client.
 
 config KNX_HARDCODED_COMMISSIONING
 	bool "Hardcoded commissioning"

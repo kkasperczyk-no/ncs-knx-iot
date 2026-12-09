@@ -89,7 +89,7 @@ User interface
          Short press toggles KNX programming mode.
          Use it after the device has attached to a Thread network (**LED 0** steadily lit).
          Hold for six seconds to perform a KNX factory reset.
-         Available only with ETS commissioning (:option:`CONFIG_KNX_ETS_COMMISSIONING`).
+         Available only with the :option:`CONFIG_KNX_MAC_COMMISSIONING` Kconfig option enabled.
 
       Button 2 and Button 3:
          Send the inverse of the reported light state (``ioo``) of the corresponding channel on the ``soo`` datapoint to the bound groups.
