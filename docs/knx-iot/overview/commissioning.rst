@@ -14,10 +14,10 @@ For more information, see `KNX IoT device bootstrapping`_.
 .. note::
    For how the |addon| implements commissioning, including Thread commissioning, KNX commissioning with ETS or another MaC, and the development-only hardcoded commissioning, see :ref:`knx_iot_addon_commissioning`.
 
-The Management and Commissioning Client
-***************************************
+The Management Client
+*********************
 
-Commissioning is driven by a Management and Commissioning Client (MaC), the tool that discovers devices, assigns addresses, downloads configuration, and installs credentials.
+Commissioning is driven by a Management Client (MaC), the tool that discovers devices, assigns addresses, downloads configuration, and installs credentials.
 In a standard KNX workflow this role is performed by the `ETS tool`_, the same engineering tool used for every KNX medium.
 ETS holds the project: the list of devices, their group addresses, and the bindings between them.
 

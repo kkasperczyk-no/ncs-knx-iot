@@ -42,7 +42,7 @@ Hardcoded commissioning
 
 For development and testing without a MaC, the |addon| also provides *hardcoded commissioning*, enabled with the :option:`CONFIG_KNX_HARDCODED_COMMISSIONING` Kconfig option.
 The samples enable it with the :file:`samples/common/overlay-knx-hardcoded.conf` configuration file.
-Combined with :file:`samples/common/overlay-thread-hardcoded.conf`, it lets devices exchange KNX messages without ETS or a Thread Commissioner.
+Combined with :file:`samples/common/overlay-thread-hardcoded.conf`, it lets devices exchange KNX messages without a MaC or a Thread Commissioner.
 
 When enabled, a device applies a fixed commissioning profile on boot instead of receiving it from a MaC (usually ETS).
 The profile includes:

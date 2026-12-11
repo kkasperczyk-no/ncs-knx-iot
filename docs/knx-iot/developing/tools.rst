@@ -16,9 +16,10 @@ Engineering Tool Software (ETS)
 *******************************
 
 The `ETS tool`_ is the standard KNX engineering tool.
-In a KNX IoT installation, it acts as the Management and Commissioning Client (MaC): it discovers devices, runs the SPAKE2+ PASE handshake, installs credentials and access tokens, assigns Individual Addresses, and downloads group and parameter tables.
+In a KNX IoT installation, it acts as the Management Client (MaC): it discovers devices, runs the SPAKE2+ PASE handshake, installs credentials and access tokens, assigns Individual Addresses, and downloads group and parameter tables.
 
-The :ref:`knx_iot_samples` are commissioned with ETS by default.
+The :ref:`knx_iot_samples` use MaC commissioning by default.
+ETS is the usual MaC in production engineering workflows.
 Use ETS **6.4 or later** with compatible product entries for your application.
 
 ETS identifies devices by serial number (:option:`CONFIG_KNX_SERIAL_NUMBER`), so each device in the same project needs a unique serial number.
@@ -67,7 +68,7 @@ Thread Border Router
 
 The `Thread Border Router`_ provides connectivity from the IEEE 802.15.4 mesh to adjacent networks on other physical layers, such as Wi-Fi or Ethernet.
 
-The :ref:`knx_iot_quickstart` uses an OpenThread Border Router (OTBR) so that ETS can reach the devices during commissioning.
+The :ref:`knx_iot_quickstart` uses an OpenThread Border Router (OTBR) so that the commissioning tool on the LAN (ETS or the Configuration Client) can reach the devices during commissioning.
 See `Thread tools`_ for Border Router setup options.
 
 nRF Sniffer for 802.15.4
